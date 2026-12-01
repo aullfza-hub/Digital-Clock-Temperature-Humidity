@@ -148,13 +148,6 @@ The following screenshots document the circuit configuration and simulated syste
 5. Observe the clock, temperature, humidity, and date on the LED Matrix.
 6. Monitor sensor readings through the Serial Monitor.
 
-## Project Limitations
-
-- This project is a simulation-based implementation using Wokwi, not a physical hardware prototype.
-- Sensor readings depend on the simulated DHT22 environment.
-- RTC time initialization depends on the compiled program time when the RTC is not running.
-- The project demonstrates basic embedded system integration rather than an industrial-grade monitoring system.
-
 ## Learning Outcomes
 
 Through this project, I practiced:
