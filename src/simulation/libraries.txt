@@ -1,0 +1,5 @@
+
+MD_Parola
+MD_MAX72XX
+DHT sensor library
+RTClib
